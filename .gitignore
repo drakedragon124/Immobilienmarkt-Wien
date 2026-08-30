@@ -3,5 +3,9 @@ __pycache__/
 .venv/
 venv/
 
-# Scrape output
+# Scraper-Ausgabe
 immobilien_uebersicht.xlsx
+
+# Diagnose-Dateien
+debug_next_data.json
+debug_seite.html
